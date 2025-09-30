@@ -15,6 +15,10 @@
 <img src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif" height="40" />
 </p>
 
+## ⚡ GitHub Views
+<p align="center">
+<img src="https://count.getloli.com/@valliena?name=valliena&theme=booru-lewd&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto&num=1233"/>
+</p>
 ---
 
 ## 𝗠𝘆 𝗧𝗲𝗰𝗸 𝗦𝘁𝗮𝗰𝗸
